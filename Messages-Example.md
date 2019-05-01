@@ -26,4 +26,4 @@
 ![Delete Nonexistent Movie](https://github.com/Max-Wendel-UFC/Movie-ws/blob/master/screenshots/request_response%20samples/DeleteMovieByIdRequestERROR.png)
 
 ## That's All Folks!
-- See messages [Install Application](https://github.com/Max-Wendel-UFC/Movie-ws/wiki/Install-Application) and [Validations Sample](https://github.com/Max-Wendel-UFC/Movie-ws/wiki/Validations-Samples).
+- See messages [Install Application](https://github.com/Max-Wendel-UFC/Movie-ws/wiki/Install-Application) and [Validations Sample](https://github.com/Max-Wendel-UFC/Movie-ws/wiki/Validations-Sample).
