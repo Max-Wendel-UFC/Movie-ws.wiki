@@ -13,4 +13,4 @@ $ mvn clean install -U
 $ mvn spring-boot:run
 ```
 ## That's All Folks!
-- See messages Example and Validation sample.
+- See [Messages Example](https://github.com/Max-Wendel-UFC/Movie-ws/wiki/Messages-Example) and [Validation Sample](https://github.com/Max-Wendel-UFC/Movie-ws/wiki/Validation-Sample).
