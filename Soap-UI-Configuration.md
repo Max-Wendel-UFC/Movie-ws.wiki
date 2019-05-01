@@ -19,6 +19,8 @@ $ ./SoapUI-x64-5.5.0.sh
 
 - Add follow Entry's:
 
+***OBS: Run the application before***
+
 ![Config](https://github.com/Max-Wendel-UFC/Movie-ws/blob/master/screenshots/config_soapui/project_config.png)
 
 - Look at the request that was generated
